@@ -1,6 +1,4 @@
-# MOCKUP TOOLs
-
-Nhóm sinh viên tìm hiểu các công cụ như bên dưới, chuẩn bị slide & demo để trình bày trước lớp.
+Nhóm sinh viên tìm hiểu các công cụ như bên dưới, chuẩn bị <span style="color: red">slide</span> & demo để trình bày trước lớp.
 
 ### 1. OFFLINE MOCKUP TOOL
 
